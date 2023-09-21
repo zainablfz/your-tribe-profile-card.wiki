@@ -5,12 +5,6 @@
 
 Hier heb ik mijn eerste ontwerpschets gemaakt tijdens de eerste les. 
 
-### Breakdownschetsen
-****
-
-
-
-
 
 
 
