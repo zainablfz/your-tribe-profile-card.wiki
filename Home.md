@@ -2,7 +2,7 @@
 
 ***
 
-Welkom in de wiki van Your Tribe Profile Card! 🦋 In deze opdracht heb ik gewerkt volgens de DLC (Development Lifecycle), wat ik gedocumenteerd heb in deze wiki
+Welkom in de wiki van Your Tribe Profile Card! 🦋 
 
 ## De opdracht
 
