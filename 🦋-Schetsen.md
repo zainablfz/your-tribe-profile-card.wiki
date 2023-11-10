@@ -7,6 +7,12 @@ Hier heb ik mijn eerste ontwerpschets gemaakt tijdens de eerste les.
 
 <img width="450" alt="Scherm­afbeelding 2023-11-10 om 12 25 16" src="https://github.com/zainablfz/your-tribe-profile-card/assets/144009548/49fdc250-f9cd-4fc2-b24c-34d609c1b2a0">
 
+### Visuele Hiërarchie
+Dit zijn een aantal idee schetsen waarbij ik ook heb nadgedacht over visuele hiërarchie
+
+<img width="400" alt="Scherm­afbeelding 2023-11-10 om 12 29 36" src="https://github.com/zainablfz/your-tribe-profile-card/assets/144009548/0b6a7bc2-0e68-46b8-a6bc-01895ef168e0">
+
+
 
 
 ### Breakdownschets
