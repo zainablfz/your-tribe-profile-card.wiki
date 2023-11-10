@@ -5,12 +5,7 @@
 
 Hier heb ik mijn eerste ontwerpschets gemaakt tijdens de eerste les. 
 
-
-
-
-
-
-
+<img width="450" alt="Scherm­afbeelding 2023-11-10 om 12 25 16" src="https://github.com/zainablfz/your-tribe-profile-card/assets/144009548/49fdc250-f9cd-4fc2-b24c-34d609c1b2a0">
 
 
 
@@ -18,3 +13,6 @@ Hier heb ik mijn eerste ontwerpschets gemaakt tijdens de eerste les.
 
 Hier heb ik mijn breakdownschets gemaakt om te kijken welke HTML elementen en CSS selectoren en properties ik nodig heb om mijn visitekaartje te coderen en mijn eindproduct heb. 
  
+<img width="450" alt="Scherm­afbeelding 2023-11-10 om 12 24 58" src="https://github.com/zainablfz/your-tribe-profile-card/assets/144009548/60fb1fc7-06cb-4164-b174-2ed04b5dc5d8">
+
+
